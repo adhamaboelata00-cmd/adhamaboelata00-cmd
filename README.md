@@ -2,7 +2,7 @@
 <h1 align="center">Adham Aboelata</h1>
 
 <h3 align="center">
-Full-Stack Developer | AI & Machine Learning Enthusiast
+Full-Stack Developer | AI & Machine Learning 
 </h3>
 
 <p align="center">
