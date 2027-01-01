@@ -57,3 +57,14 @@ Coming Soon! 🚀
 <h3 align="center">
   Building the Future Through Code & AI.
 </h3>
+
+---
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/adham-aboelata-3b2863373/">
+    <img src="https://img.shields.io/badge/LinkedIn-Adham%20Aboelata-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
